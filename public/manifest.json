@@ -1,0 +1,18 @@
+{
+    "name": "AI CAD - Design Assistant",
+    "short_name": "AI CAD",
+    "description": "Hand-Drawn 3D CAD with AI Analysis & Thermal Simulation",
+    "start_url": "/",
+    "display": "standalone",
+    "orientation": "any",
+    "background_color": "#030712",
+    "theme_color": "#4f46e5",
+    "icons": [
+        {
+            "src": "/icon.svg",
+            "sizes": "any",
+            "type": "image/svg+xml",
+            "purpose": "any"
+        }
+    ]
+}
